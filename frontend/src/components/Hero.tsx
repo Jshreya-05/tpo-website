@@ -26,7 +26,7 @@ const heroCards = [
   },
   {
     icon: '📅',
-    title: 'Upcoming Events',
+    title: 'Upcoming Drives',
     desc: 'Explore more opportunities here',
     link: '/upcoming-events',
   },
